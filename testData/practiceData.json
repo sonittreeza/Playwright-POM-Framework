@@ -1,0 +1,12 @@
+[
+  {
+    "country": "India",
+    "dropdown": "option2",
+    "alertName": "Sonit"
+  },
+  {
+    "country": "Canada",
+    "dropdown": "option3",
+    "alertName": "John"
+  }
+]
